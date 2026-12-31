@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: baytak-masry
+    env: node
+    plan: free
+    rootDir: .
+    buildCommand: cd server && npm install
+    startCommand: cd server && node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        value: "*"

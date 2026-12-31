@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بيتك مصري | أكل بيتي بطعم البيت</title>
+  <meta name="description" content="مطعم بيتك مصري للأكل البيتي الأصيل: كشري، ملوخية بالطشة، محشي، فطير مشلتت بالسمن البلدي، ورز بلبن. اطلب أونلاين أو احجز ترابيزتك الآن." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b8442e'/%3E%3Cpath d='M14 30 32 14l18 16v20H14z' fill='none' stroke='%23f0cf8f' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M26 50V38a6 6 0 0 1 12 0v12' fill='none' stroke='%23f0cf8f' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="bg-photo-veil" aria-hidden="true"></div>
+
+  <!-- Fixed Glass Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo" aria-label="بيتك مصري - الرئيسية">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 10v10h14V10" />
+              <path d="M9 20v-5a3 3 0 0 1 6 0v5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span>بيتك مصري</span>
+            <small>أكل بيتي أصيل</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a href="index.html" class="nav-link active">الرئيسية</a>
+          <a href="menu.html" class="nav-link">المنيو</a>
+          <a href="about.html" class="nav-link">عننا</a>
+          <a href="reservation.html" class="nav-link">الحجز</a>
+          <a href="contact.html" class="nav-link">تواصل معنا</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="cart-btn" data-open-cart aria-label="افتح السلة">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1" /><circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6" />
+            </svg>
+            <span class="cart-count">0</span>
+          </button>
+          <a href="menu.html" class="btn btn-primary btn-sm header-cta">اطلب دلوقتي</a>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav glass-strong" aria-label="قائمة الموبايل">
+    <a href="index.html" class="nav-link active">الرئيسية</a>
+    <a href="menu.html" class="nav-link">المنيو</a>
+    <a href="about.html" class="nav-link">عننا</a>
+    <a href="reservation.html" class="nav-link">الحجز</a>
+    <a href="contact.html" class="nav-link">تواصل معنا</a>
+    <button type="button" class="btn btn-primary btn-block" data-open-cart>اطلب دلوقتي (السلة)</button>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-feast.jpg" alt="سفرة أكل بيتي مصري تضم ملوخية وكشري ومحشي وفطير مشلتت" fetchpriority="high" />
+      </div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-glass-card">
+            <span class="hero-kicker">أصالة المطبخ المصري الدافئ</span>
+            <h1 class="hero-title">أكل بيتي بطعم البيت</h1>
+            <p class="hero-desc">
+              من ريحة طشة الملوخية لحد قرمشة بصل الكشري وتوريقة الفطير المشلتت بالسمن البلدي — كل طبق بنطبخه بحب ونضافة كأنك قاعد على سفرة بيتكم.
+            </p>
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-primary">شوف المنيو</a>
+              <a href="reservation.html" class="btn btn-glass">احجز ترابيزة</a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-stat">
+                <strong>+١٥ صنف</strong>
+                <span>طازة يومياً</span>
+              </div>
+              <div class="hero-stat">
+                <strong>سمن بلدي</strong>
+                <span>ومكونات طبيعية</span>
+              </div>
+              <div class="hero-stat">
+                <strong>٤.٩ / ٥</strong>
+                <span>تقييم ضيوفنا</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-side-cards" aria-hidden="true">
+            <a href="menu.html?cat=غدا" class="mini-dish-glass glass">
+              <img src="assets/koshary.jpg" alt="كشري مصري" />
+              <div>
+                <h3>كشري مصري على أصوله</h3>
+                <p>٧٥ ج.م</p>
+              </div>
+            </a>
+            <a href="menu.html?cat=فطار" class="mini-dish-glass glass">
+              <img src="assets/feteer.jpg" alt="فطير مشلتت" />
+              <div>
+                <h3>فطير مشلتت بالسمن البلدي</h3>
+                <p>١٦٥ ج.م</p>
+              </div>
+            </a>
+            <a href="menu.html?cat=حلويات" class="mini-dish-glass glass">
+              <img src="assets/roz-bel-laban.jpg" alt="رز بلبن" />
+              <div>
+                <h3>رز بلبن بالقشطة والمكسرات</h3>
+                <p>٥٥ ج.م</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Most Popular Section (3 cards) -->
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">اختيارات ضيوفنا</span>
+          <h2 class="section-title">الأكثر طلباً</h2>
+          <p class="section-subtitle">أكتر ٣ أطباق الناس بتحبها وتطلبها كل يوم من مطبخ بيتك مصري.</p>
+        </div>
+
+        <div id="popular-grid" class="cards-grid-3">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+
+        <div style="text-align:center;margin-top:2.2rem;" data-reveal>
+          <a href="menu.html" class="btn btn-gold">تصفح المنيو الكامل</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="about-media glass" data-reveal>
+            <img src="assets/interior.jpg" alt="أجواء مطعم بيتك مصري الدافئة بالفوانيس النحاسية" loading="lazy" />
+            <div class="about-float-note glass-strong">
+              <strong>دفء اللمّة المصرية</strong>
+              <span>أجواء هادية وترابيزات عائلية تحسّسك إنك في بيتك.</span>
+            </div>
+          </div>
+
+          <div class="about-copy glass" data-reveal>
+            <span class="section-eyebrow">حكايتنا</span>
+            <h2>وصفة العيلة.. من قلب القاهرة لسفرتك</h2>
+            <p>
+              في «بيتك مصري»، بدأنا بفكرة بسيطة: نرجّع طعم الأكل البيتي الحقيقي اللي بنشتاق له كل يوم. بنختار الخضار الطازة الصبح بدري، وبنطبخ على نار هادية بالتوابل الأصلية والسمن البلدي من غير أي إضافات صناعية.
+            </p>
+            <p>
+              سواء كنت معدي علينا في فطار فطير مشلتت، أو بتطلب غدا للعيلة، أو جاي تحلي بطاجن أم علي ورز بلبن.. دايماً هتلاقي نفس الطعم الدافئ والضحكة الحلوة.
+            </p>
+            <div class="values-list">
+              <div class="value-pill glass-soft">
+                <strong>طازة كل يوم</strong>
+                <span>كل وجبة بتتجهز في نفس اليوم</span>
+              </div>
+              <div class="value-pill glass-soft">
+                <strong>توصيل سريع</strong>
+                <span>الأكل بيوصلك سخن زي ما طلع من الفرن</span>
+              </div>
+            </div>
+            <div style="margin-top:1.5rem;">
+              <a href="about.html" class="btn btn-glass">اعرف قصتنا أكتر</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">قالوا عننا</span>
+          <h2 class="section-title">آراء عملائنا</h2>
+          <p class="section-subtitle">كلام يفرح القلب من ضيوفنا اللي جربوا طعم البيت عندنا.</p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="review-card glass" data-reveal>
+            <div class="stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text">«طاجن الملوخية بالطشة رجّعني لبيت جدتي بجد! والرز بالشعرية مفلفل والأكل وصل سخن وفي منتهى النضافة.»</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">س</div>
+              <div>
+                <strong>سارة عبد الرحمن</strong>
+                <span>المعادي • طلب توصيل</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card glass" data-reveal>
+            <div class="stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text">«أحلى فطير مشلتت بالسمن البلدي دقته في القاهرة، مع القشطة والعسل الأسود حكاية تانية. والمكان هادي ودافئ جداً للعيلة.»</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">م</div>
+              <div>
+                <strong>محمود الشافعي</strong>
+                <span>مدينة نصر • حجز ترابيزة</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card glass" data-reveal>
+            <div class="stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text">«الكشري مظبوط بالظبط والدقة بتاعته روعة، والرز بلبن بالقشطة خفيف ومسكر باعتدال. بقى مكاني المفضل أنا وصحابي.»</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">ن</div>
+              <div>
+                <strong>نور الهدى طارق</strong>
+                <span>الدقي • طلب توصيل</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band glass" data-reveal>
+          <div>
+            <h2>جاهز لطعم الأكل البيتي؟</h2>
+            <p>احجز ترابيزتك مع العيلة أو اطلب وجبتك دلوقتي وتوصلك سخنة لحد باب البيت.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="reservation.html" class="btn btn-gold">احجز ترابيزة</a>
+            <a href="menu.html" class="btn btn-primary">اطلب من المنيو</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Glass Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:0.85rem;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-5a3 3 0 0 1 6 0v5"/></svg>
+            </span>
+            <span class="brand-text">
+              <span>بيتك مصري</span>
+              <small>أكل بيتي بطعم البيت</small>
+            </span>
+          </a>
+          <p>مطعم مصري دافئ بيقدّم أشهر الأكلات البيتية الأصيلة بمكونات طازة وسمن بلدي وحب حقيقي للضيافة.</p>
+          <div class="social-row">
+            <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="فيسبوك">f</a>
+            <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="إنستجرام">ig</a>
+            <a class="social-btn" href="https://wa.me/201001234567" target="_blank" rel="noopener" aria-label="واتساب">wa</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>صفحات الموقع</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="menu.html">المنيو</a></li>
+            <li><a href="about.html">عننا</a></li>
+            <li><a href="reservation.html">احجز ترابيزة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+            <li><a href="admin.html">لوحة الإدارة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>مواعيد العمل</h3>
+          <p>يومياً من ٩ صباحاً حتى ١٢ منتصف الليل</p>
+          <p>الجمعة: من ١٠ صباحاً حتى ١ صباحاً</p>
+          <p style="color:var(--gold-soft);margin-top:0.6rem;">توصيل طازة وسخن طوال اليوم</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>العنوان والتواصل</h3>
+          <p>١٤ شارع الهرم، الجيزة — القاهرة، مصر</p>
+          <p>واتساب: <a href="https://wa.me/201001234567" dir="ltr" style="color:var(--gold-soft);">+20 100 123 4567</a></p>
+          <div style="margin-top:0.85rem;">
+            <a class="btn btn-whatsapp btn-sm" href="https://wa.me/201001234567" target="_blank" rel="noopener">كلمنا واتساب</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© ٢٠٢٦ بيتك مصري — جميع الحقوق محفوظة.</span>
+        <span>مصنوع بحب وطعم مصري أصيل</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
