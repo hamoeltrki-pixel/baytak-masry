@@ -190,6 +190,18 @@
     return `${getApiBase()}${path}`;
   }
 
+  async function safeParseJson(res) {
+    const ct = (res.headers.get("content-type") || "").toLowerCase();
+    if (!ct.includes("application/json")) {
+      throw new Error(
+        location.hostname.endsWith("github.io") && !getApiBase()
+          ? "السيرفر غير مربوط بعد! صفحة GitHub Pages تشغّل التصميم فقط. ارفع السيرفر على Render ثم اضغط «إعدادات السيرفر» وضع الرابط."
+          : "السيرفر لم يرجع بيانات صالحة. تأكد من أن السيرفر يعمل بشكل صحيح."
+      );
+    }
+    return res.json();
+  }
+
   function esc(str) {
     return String(str ?? "")
       .replace(/&/g, "&amp;")
@@ -551,7 +563,7 @@
           items: cart.map((i) => ({ id: i.id, qty: i.qty })),
         }),
       });
-      const data = await res.json();
+      const data = await safeParseJson(res);
       if (!res.ok) throw new Error(data.error || "حصل مشكلة في إرسال الطلب.");
 
       localStorage.removeItem(CART_KEY);
@@ -722,7 +734,7 @@
             notes: notesEl.value.trim(),
           }),
         });
-        const data = await res.json();
+        const data = await safeParseJson(res);
         if (!res.ok) throw new Error(data.error || "تعذر تسجيل الحجز.");
 
         form.reset();
@@ -797,7 +809,7 @@
             message: msgEl.value.trim(),
           }),
         });
-        const data = await res.json();
+        const data = await safeParseJson(res);
         if (!res.ok) throw new Error(data.error || "تعذر إرسال الرسالة.");
 
         form.reset();
@@ -1081,7 +1093,7 @@
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ password: passEl.value }),
           });
-          const data = await res.json();
+          const data = await safeParseJson(res);
           if (!res.ok) throw new Error(data.error || "كلمة المرور غير صحيحة.");
           sessionStorage.setItem(TOKEN_KEY, data.token);
           passEl.value = "";
